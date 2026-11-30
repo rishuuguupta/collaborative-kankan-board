@@ -1,0 +1,14 @@
+{
+  "name": "collaborative-kanban-board-mern",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MERN (MongoDB, Express, React + TypeScript, Node.js) real-time collaborative Kanban board with Server-Sent Events.",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n \"API,WEB\" -c \"cyan,magenta\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
