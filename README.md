@@ -49,9 +49,8 @@ Open `http://localhost:5173` in **two browser tabs or windows** to test real-tim
 
 ---
 
-## What Is Complete and What Is Not
+## What Is Completed
 
-### Completed
 - **Four Fixed Columns in Order:** `Backlog`, `Todo`, `In Progress`, and `Done`, fetched from `GET /api/board`.
 - **Full Task CRUD:** Create (`POST /api/tasks`), edit (`PATCH /api/tasks/:id`), and delete (`DELETE /api/tasks/:id`) tasks matching the required `Task` shape (`id`, `title`, `description`, `priority`, `assignee`, `status`, `position`, `updatedAt`) persisted in MongoDB.
 - **Drag and Drop:** Reorder tasks within a column and move tasks across columns, persisting `status` and normalized `position` values in MongoDB.
@@ -60,10 +59,6 @@ Open `http://localhost:5173` in **two browser tabs or windows** to test real-tim
 - **Task Detail Drawer:** Clicking a task opens a slide-over drawer to view and edit `title`, `description`, `priority`, `assignee`, and `status`, or delete the task.
 - **Optimistic Updates & Rollback:** Immediate UI changes on drag/drop, create, edit, and delete with state snapshot rollback and error toast alerts when API calls fail.
 - **Real-Time Collaboration (`GET /api/events`):** SSE stream pushing `task:created`, `task:updated`, and `task:deleted` events across connected clients without reloading the page.
-
-### Not Included / Out of Scope
-- **User Authentication / RBAC:** Assignee names are entered or selected directly without full login/auth flows.
-- **Subtasks, Comments & Attachments:** Scoped strictly to the assignment's `Task` model.
 
 ---
 
@@ -87,6 +82,3 @@ Open `http://localhost:5173` in **two browser tabs or windows** to test real-tim
 
 ---
 
-## Coding Agents Used
-
-- **Gemini (AI Coding Assistant):** Used to generate and adapt the MERN (MongoDB/Mongoose, Express, React + TypeScript, Node.js) Kanban board codebase, SSE broadcaster, optimistic rollback logic, and documentation. Reviewed and verified against all assignment requirements.
